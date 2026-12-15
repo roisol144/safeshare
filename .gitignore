@@ -1,0 +1,11 @@
+# Build output
+.build/
+build/
+*.app
+
+# macOS
+.DS_Store
+
+# Files with fake (but real-looking) secrets: kept local only
+LIVE_TEST.md
+selftest-cases.tsv
